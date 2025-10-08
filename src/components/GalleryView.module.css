@@ -1,0 +1,235 @@
+.gallery-view {
+  padding: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.gallery-view h1 {
+  color: #333;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.filter-section {
+  background: white;
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.filter-section h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.type-filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.type-filter {
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+  text-transform: capitalize;
+}
+
+.type-filter:hover {
+  background: #f5f5f5;
+}
+
+.type-filter.active {
+  color: white;
+  border-color: transparent;
+}
+
+.type-filter.active.type-normal {
+  background-color: #a8a878;
+}
+.type-filter.active.type-fire {
+  background-color: #f08030;
+}
+.type-filter.active.type-water {
+  background-color: #6890f0;
+}
+.type-filter.active.type-electric {
+  background-color: #f8d030;
+  color: #333;
+}
+.type-filter.active.type-grass {
+  background-color: #78c850;
+}
+.type-filter.active.type-ice {
+  background-color: #98d8d8;
+}
+.type-filter.active.type-fighting {
+  background-color: #c03028;
+}
+.type-filter.active.type-poison {
+  background-color: #a040a0;
+}
+.type-filter.active.type-ground {
+  background-color: #e0c068;
+}
+.type-filter.active.type-flying {
+  background-color: #a890f0;
+}
+.type-filter.active.type-psychic {
+  background-color: #f85888;
+}
+.type-filter.active.type-bug {
+  background-color: #a8b820;
+}
+.type-filter.active.type-rock {
+  background-color: #b8a038;
+}
+.type-filter.active.type-ghost {
+  background-color: #705898;
+}
+.type-filter.active.type-dragon {
+  background-color: #7038f8;
+}
+.type-filter.active.type-dark {
+  background-color: #705848;
+}
+.type-filter.active.type-steel {
+  background-color: #b8b8d0;
+}
+.type-filter.active.type-fairy {
+  background-color: #ee99ac;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.gallery-item {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 10px;
+  cursor: pointer;
+  text-decoration: none;
+  color: inherit;
+}
+
+.gallery-item:hover {
+  background: #f5f5f5;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+}
+
+.gallery-item-info {
+  text-align: center;
+  padding-top: 10px;
+}
+
+.gallery-item-id {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 5px;
+}
+
+.gallery-item-name {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+  text-transform: capitalize;
+  margin: 5px 0;
+}
+
+.gallery-types {
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.gallery-type-badge {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: bold;
+  color: white;
+  text-transform: capitalize;
+}
+
+.gallery-type-badge.type-normal {
+  background-color: #a8a878;
+}
+.gallery-type-badge.type-fire {
+  background-color: #f08030;
+}
+.gallery-type-badge.type-water {
+  background-color: #6890f0;
+}
+.gallery-type-badge.type-electric {
+  background-color: #f8d030;
+  color: #333;
+}
+.gallery-type-badge.type-grass {
+  background-color: #78c850;
+}
+.gallery-type-badge.type-ice {
+  background-color: #98d8d8;
+}
+.gallery-type-badge.type-fighting {
+  background-color: #c03028;
+}
+.gallery-type-badge.type-poison {
+  background-color: #a040a0;
+}
+.gallery-type-badge.type-ground {
+  background-color: #e0c068;
+}
+.gallery-type-badge.type-flying {
+  background-color: #a890f0;
+}
+.gallery-type-badge.type-psychic {
+  background-color: #f85888;
+}
+.gallery-type-badge.type-bug {
+  background-color: #a8b820;
+}
+.gallery-type-badge.type-rock {
+  background-color: #b8a038;
+}
+.gallery-type-badge.type-ghost {
+  background-color: #705898;
+}
+.gallery-type-badge.type-dragon {
+  background-color: #7038f8;
+}
+.gallery-type-badge.type-dark {
+  background-color: #705848;
+}
+.gallery-type-badge.type-steel {
+  background-color: #b8b8d0;
+}
+.gallery-type-badge.type-fairy {
+  background-color: #ee99ac;
+}
+
+.loading {
+  text-align: center;
+  font-size: 24px;
+  color: #3d7dca;
+  padding: 50px;
+}
+
+.no-results {
+  text-align: center;
+  font-size: 18px;
+  color: #666;
+  padding: 50px;
+}
